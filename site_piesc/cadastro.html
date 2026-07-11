@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Igreja Ponte de Amor</title>
+
+    <link rel="stylesheet" href="css/cadrastro.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Igraja Ponte de Amor</h1>
+        <h2>Criar uma conta</h2>
+
+        <form id="formCadastro"
+
+        <label for="nome">Nome Completo</label>
+        <input type="text" id="nome" nome="nome" placeholder="Digite seu nome completo" required>
+    
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(44) 9999-9999" required>
+
+        <label for="nascimento">Data de Nascimento</label>
+        <input type="date" id="nascimento" name="nascimento" required>
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+
+        <label for="confirmarSenha">Confirmar Senha</label>
+        <input type="password" id="confirmarSenha" name="confirmarSenha" placeholder="Confirme sua senha" required>
+
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <p>Já tem uma conta? <a href="login.html">Faça login</a></p>
+    </div>
+
+    <script src="js/cadastro.js"></script>
+    
+</body>
+</html>
